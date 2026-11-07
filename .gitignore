@@ -11,3 +11,6 @@ venv/
 .pytest_cache/
 
 # --- Playwright / test out
+
+# --- APIDemos mobile app ---
+   apps/*.apk
